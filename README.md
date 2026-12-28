@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @nickcoder20000
+- 👋 Hi, I’m @Nick
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning nix
 - 💞️ I’m looking to collaborate on github
